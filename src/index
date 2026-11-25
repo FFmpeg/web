@@ -35,6 +35,76 @@
     News
   </h1>
 
+  <h3 id="pr9.1">November 20th, 2026, FFmpeg 9.1 <span title="Carl Friedrich Gauss">"Gauss"</span></h3>
+  <p>
+  A new minor release, <a href="download.html#release_9.1">FFmpeg 9.1 <span title="Carl Friedrich Gauss">"Gauss"</span></a>,
+  is now available for download. Here are some of the highlights:
+  <br /><br />
+  Protocols:
+  <ul>
+    <li>handle - support for Windows Handles</li>
+    <li>libcurl - use curl for HTTP(s) transport</li>
+  </ul>
+  Bitstream Filters:
+  <ul>
+    <li>Graph based bitstream filtering API</li>
+    <li>jpegapp - inject JPEG APP0..APP15 segments</li>
+    <li>lcevc_merge - LCEVC payload merging</li>
+    <li>side_data - remove side_data elements or filter packets</li>
+    <li>trim - similar to the frame filter but operates on packets</li>
+  </ul>
+  Demuxers:
+  <ul>
+    <li>jpeg_mpf - JPEG Multi-Picture Format</li>
+    <li>ktx - KTX 1.0 (Khronos Texture) for ASTC</li>
+    <li>mpeg - DVD-Audio LPCM demuxing in MPEG-PS</li>
+    <li>mvr - MVR CCTV</li>
+  </ul>
+  Decoders:
+  <ul>
+    <li>adpcm_ima_citrix - ADPCM IMA Citrix</li>
+    <li>adpcm_rhetorex - Rhetorex ADPCM</li>
+    <li>h264 - data partitioning support in the native decoder</li>
+    <li>imm6 - Infinity IMM6 video</li>
+    <li>libastcenc - ASTC (Adaptive Scalable Texture Compression) image using astc-encoder</li>
+    <li>pcm_dvda - DVD-Audio LPCM</li>
+    <li>rw2 - Panasonic RW2</li>
+  </ul>
+  Filters:
+  <ul>
+    <li>fruc_vulkan - NVIDIA optical flow accelerated framerate interpolation</li>
+    <li>gainmap - compute HDR gain maps</li>
+    <li>latticepal - convert RGB input to PAL8 with a per-frame palette</li>
+    <li>vqe_amf - AMD AMF VQ Enhancer filter</li>
+  </ul>
+  Encoders:
+  <ul>
+    <li>aac - extensive improvements to the native encoder</li>
+    <li>apv_vulkan - APV via Vulkan</li>
+    <li>dsd_msbf - DSD (Direct Stream Digital) audio, most significant bit first</li>
+    <li>libastcenc - ASTC (Adaptive Scalable Texture Compression) image using astc-encoder</li>
+    <li>libfdk_xhe_aac - xHE-AAC encoding</li>
+  </ul>
+  Muxers:
+  <ul>
+    <li>iterm2 - iTerm2 inline image protocol</li>
+    <li>jpeg_mpf - JPEG Multi-Picture Format</li>
+    <li>ktx - KTX 1.0 (Khronos Texture) for ASTC</li>
+    <li>LCEVC track muxing support in MPEG-TS</li>
+  </ul>
+  Other enhancements are
+  <ul>
+    <li>AVFoundation input device selection by unique ID and USB serial number</li>
+    <li>D3D12 DirectML zero-copy inference for the ONNX Runtime DNN backend</li>
+    <li>ffmpeg CLI dual track LCEVC handling</li>
+    <li>NVDEC CUARRAY hwaccels</li>
+  </ul>
+  </p>
+
+  <p>
+    We recommend users, distributors, and system integrators to upgrade unless they use current git master.
+  </p>
+
   <h3 id="ci2026">November 10th, 2026, GitHub and Blacksmith Sponsor FFmpeg's CI</h3>
   <p>
   FFmpeg's CI ran about 860 hours of jobs in April and over 4,000 hours in
