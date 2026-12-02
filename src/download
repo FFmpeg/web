@@ -500,12 +500,12 @@ libpostproc    58.  3.100</pre>
     <div class="col-md-3">
       <a class="btn btn-success" href="releases/ffmpeg-7.1.6.tar.bz2">Download bzip2 tarball</a>
       <small><a href="releases/ffmpeg-7.1.6.tar.bz2.asc">PGP signature</a></small>
-      <small><a href="releases/ffmpeg-7.1.6.tar.xz.pq.asc">PQ signature</a></small>
+      <small><a href="releases/ffmpeg-7.1.6.tar.bz2.pq.asc">PQ signature</a></small>
     </div> <!-- col -->
     <div class="col-md-3">
       <a class="btn btn-success" href="releases/ffmpeg-7.1.6.tar.gz">Download gzip tarball</a>
       <small><a href="releases/ffmpeg-7.1.6.tar.gz.asc">PGP signature</a></small>
-      <small><a href="releases/ffmpeg-7.1.6.tar.xz.pq.asc">PQ signature</a></small>
+      <small><a href="releases/ffmpeg-7.1.6.tar.gz.pq.asc">PQ signature</a></small>
     </div> <!-- col -->
     <div class="col-md-3 text-right">
       <small><a href="https://git.ffmpeg.org/gitweb/ffmpeg.git/shortlog/n7.1.6">Changelog</a></small>
