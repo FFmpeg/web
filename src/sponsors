@@ -71,7 +71,7 @@
       <h3><a href="https://www.anthropic.com/">Anthropic</a></h3>
       <p>
         Anthropic gives some FFmpeg developers access to Claude through its
-        open source program.
+        open source program and provides its OSS Scanner to FFmpeg.
       </p>
     </div> <!-- well -->
   </div> <!-- col -->
@@ -79,7 +79,7 @@
     <div class="well">
       <h3><a href="https://openai.com/">OpenAI</a></h3>
       <p>
-        OpenAI provides API credits to FFmpeg.
+        OpenAI provides FFmpeg with ChatGPT Enterprise and free credits.
       </p>
     </div> <!-- well -->
   </div> <!-- col -->
@@ -90,7 +90,7 @@
     <div class="well">
       <h3><a href="https://www.spacex.com/">SpaceX</a></h3>
       <p>
-        SpaceX provides free credits to FFmpeg developers.
+        SpaceX provides the FFmpeg team with Grok Ultra seats and free credits.
       </p>
     </div> <!-- well -->
   </div> <!-- col -->
